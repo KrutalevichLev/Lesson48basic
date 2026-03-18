@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 
-#define DEFAUTL_SIZE 1000
+#define DEFAUTL_SIZE 100000
 
 using namespace std;
 

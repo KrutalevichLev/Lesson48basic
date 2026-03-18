@@ -36,3 +36,21 @@ string convert(int array[], int length) {
 
 	return msg;
 }
+
+string get_time(long long start, long long finish) {
+	if (start > finish) {
+		long long int temp = start;
+		start = finish;
+		finish = start;
+	}
+
+	string msg = "\n";
+
+	long long time = finish - start;
+
+	msg += to_string(time / 3600);
+	msg += ':' + to_string(time % 3600 / 60);
+	msg += ':' + to_string(time % 60);
+	
+	return msg;
+}
